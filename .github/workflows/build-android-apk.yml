@@ -33,7 +33,17 @@ jobs:
           mkdir -p android-app/app/src/main/assets/bankapp
           cp app.py android-app/app/src/main/assets/bankapp/app.py
           cp -R static android-app/app/src/main/assets/bankapp/static
-          echo "Project source restored successfully."
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("android-app/app/build.gradle")
+          s = p.read_text()
+          old = "python {\n    version '3.11'\n}"
+          new = "chaquopy {\n    defaultConfig {\n        version = '3.11'\n    }\n}"
+          if old not in s:
+              raise SystemExit("Expected Chaquopy Python DSL block was not found")
+          p.write_text(s.replace(old, new))
+          PY
+          echo "Project source restored and Android Gradle config patched successfully."
 
       - name: Set up Java 17
         uses: actions/setup-java@v4
@@ -48,6 +58,11 @@ jobs:
 
       - name: Install Android SDK packages
         run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+
+      - name: Set up Python for Chaquopy
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
