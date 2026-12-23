@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10182e">
+  <meta name="description" content="ICICI BANK Branch Operations & Management Portal — independent local demo website.">
+  <title>ICICI BANK | Branch Operations Management</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div id="toastRoot" class="toast-root" aria-live="polite"></div>
+
+  <!-- Public home page -->
+  <section id="homePage" class="page public-page">
+    <header class="public-nav wrap">
+      <a class="brand-lockup" href="#home" aria-label="Portal home">
+        <span class="brand-mark"><span>₹</span><i></i></span>
+        <span><b id="brandTitle">ICICI BANK</b><small>BRANCH MANAGEMENT PORTAL</small></span>
+      </a>
+      <nav class="desktop-links"><a href="#about">About</a><a href="#services">Platform</a><a href="#news">News & Notices</a><a href="#branchInfo">Branch Details</a></nav>
+      <button class="btn btn-primary nav-login" id="homeLoginBtn">Portal Login <span>↗</span></button>
+      <button class="mobile-menu" id="mobileMenuBtn" aria-label="Open menu">☰</button>
+    </header>
+
+    <main>
+      <section class="hero wrap" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse-dot"></span> ICICI BANK · BRANCH OPERATIONS WORKSPACE</div>
+          <h1>Smarter banking operations.<br><em>One connected workspace.</em></h1>
+          <p class="hero-lead" id="heroWelcome">Organize branch records, service workflows, cash registers, loan follow-ups and team tasks through one modern management portal.</p>
+          <div class="hero-actions"><button class="btn btn-primary btn-large" id="heroLoginBtn">Explore Login Portal <span>→</span></button><a class="text-link" href="#services">Explore platform <span>↓</span></a></div>
+          <div class="hero-proof"><div class="avatar-stack"><span>₹</span><span>✦</span><span>◈</span></div><div><b>One workspace. Multiple roles.</b><small>Management · Staff · Customer · Audit</small></div></div>
+        </div>
+        <div class="hero-visual" aria-label="Animated 3D-style bank illustration">
+          <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+          <div class="float-sticker sticker-rupee">₹<small>Secure records</small></div>
+          <div class="float-sticker sticker-shield">✦<small>Role access</small></div>
+          <div class="float-sticker sticker-chart">↗<small>Live analytics</small></div>
+          <div class="bank-scene">
+            <div class="scene-ground"></div>
+            <div class="bank-building">
+              <div class="bank-roof"><div class="roof-top"></div><div class="roof-front"></div></div>
+              <div class="bank-upper"><div class="upper-window"></div><div class="upper-window"></div><div class="upper-window"></div></div>
+              <div class="bank-columns"><i></i><i></i><i></i><i></i></div>
+              <div class="bank-base"><span>BRANCH OPERATIONS</span></div>
+            </div>
+            <div class="coin coin-one">₹</div><div class="coin coin-two">₹</div><div class="coin coin-three">₹</div>
+          </div>
+          <div class="visual-caption"><span class="live-light"></span> INTERACTIVE BANKING WORKSPACE <b>3D</b></div>
+        </div>
+      </section>
+
+      <section class="ticker-wrap"><div class="ticker-label">PORTAL UPDATES</div><div class="ticker-track" id="tickerTrack"><span>Secure role-based access</span><span>•</span><span>20 visual themes</span><span>•</span><span>Operational records & reporting</span><span>•</span><span>Maker-checker workflow</span></div></section>
+
+      <section id="about" class="section wrap">
+        <div class="section-heading"><div><div class="eyebrow">ABOUT THE BANK / BRANCH</div><h2>Branch information with<br><em>organized digital operations.</em></h2></div><p id="bankPublicDescription">This is an independent ICICI BANK-themed demo website for previewing branch-management workflows. It is not an official ICICI Bank website, is not affiliated with ICICI Bank, and does not execute real banking transactions.</p></div>
+        <div class="about-grid">
+          <article class="about-card about-card-main"><div class="card-icon icon-violet">◈</div><h3>Centralized branch records</h3><p>Bring customer service requests, staff tasks, operational registers, loan follow-ups and internal reports into a structured workspace.</p><span class="card-watermark">01</span></article>
+          <article class="about-card"><div class="card-icon icon-orange">▤</div><h3>Role-specific access</h3><p>Dedicated access paths for administration, management, branch teams, customers and audit users.</p><span class="card-watermark">02</span></article>
+          <article class="about-card"><div class="card-icon icon-green">⌁</div><h3>Traceable workflows</h3><p>Pending, approved and rejected entries retain a clear review trail with maker-checker controls.</p><span class="card-watermark">03</span></article>
+        </div>
+      </section>
+
+      <section id="services" class="section feature-section">
+        <div class="wrap">
+          <div class="section-heading"><div><div class="eyebrow">PLATFORM CAPABILITIES</div><h2>Everything organized.<br><em>Nothing hidden.</em></h2></div><p>Open a module from your authorized dashboard. The system clearly labels sample records so illustrative values are never confused with official bank balances.</p></div>
+          <div class="feature-grid">
+            <div class="feature-tile"><span class="feature-emoji">👥</span><b>Customer Records</b><small>Profiles · Service history</small></div>
+            <div class="feature-tile"><span class="feature-emoji">💵</span><b>Cash Registers</b><small>Opening · Closing · Denomination</small></div>
+            <div class="feature-tile"><span class="feature-emoji">📥</span><b>Deposit Register</b><small>Entry · Review · Reports</small></div>
+            <div class="feature-tile"><span class="feature-emoji">📤</span><b>Withdrawal Register</b><small>Service records · Status</small></div>
+            <div class="feature-tile"><span class="feature-emoji">🏦</span><b>Loan Management</b><small>Applications · Documents</small></div>
+            <div class="feature-tile"><span class="feature-emoji">🗓️</span><b>EMI Follow-ups</b><small>Schedules · Due reminders</small></div>
+            <div class="feature-tile"><span class="feature-emoji">🧾</span><b>Customer Services</b><small>Complaints · Requests</small></div>
+            <div class="feature-tile"><span class="feature-emoji">📊</span><b>Reports & Analytics</b><small>Charts · Date filters</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="news" class="section wrap news-section">
+        <div class="section-heading"><div><div class="eyebrow">LATEST PUBLIC UPDATES</div><h2>News, notices &<br><em>branch announcements.</em></h2></div><span class="source-chip"><span class="pulse-dot"></span> OFFICIAL SOURCE FEED</span></div>
+        <div class="news-grid">
+          <div class="news-main"><div class="news-header"><span class="news-source-icon">RBI</span><div><b>Reserve Bank of India</b><small>Public press releases · Live RSS feed</small></div><a href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx" target="_blank" rel="noopener">Official page ↗</a></div><div id="liveNewsList" class="live-news-list"><div class="skeleton-line"></div><div class="skeleton-line short"></div><div class="skeleton-line"></div></div><div id="newsFeedStatus" class="feed-status">Connecting to official public feed…</div></div>
+          <div class="branch-notice-panel"><div class="notice-panel-top"><span>📣</span><b>Branch notices</b></div><p>Announcements published by authorized portal management appear here.</p><div id="publicNotices" class="public-notices"><span class="muted">Loading notices…</span></div><button class="btn btn-outline btn-block" id="noticeLoginBtn">Management login to publish</button></div>
+        </div>
+        <p class="disclaimer-line">Public information feed only. RBI updates are linked to the RBI website; they are not ICICI Bank internal circulars or branch instructions. For official ICICI Bank information, visit <a href="https://www.icicibank.com/" target="_blank" rel="noopener" style="color:var(--primary);font-weight:700">the official ICICI Bank website ↗</a>.</p>
+      </section>
+
+      <section id="branchInfo" class="section branch-section">
+        <div class="wrap branch-info-grid"><div><div class="eyebrow">BRANCH INFORMATION</div><h2>One place for<br><em>branch essentials.</em></h2><p>These details are configurable by authorized management. Add only information approved for public display.</p><button class="btn btn-primary" id="branchLoginBtn">Open management portal →</button></div><div class="branch-info-card"><div class="branch-card-head"><div class="branch-mini-logo">⌂</div><span class="demo-pill">CONFIGURABLE PROFILE</span></div><h3 id="publicBranchName">ICICI BANK</h3><p id="publicBranchAddress">Enter your authorized branch address in Settings</p><div class="branch-details"><div><small>CONTACT</small><b id="publicBranchPhone">Not configured</b></div><div><small>EMAIL</small><b id="publicBranchEmail">Not configured</b></div><div><small>IFSC (PUBLIC)</small><b id="publicBranchIfsc">Not configured</b></div><div><small>WORKING HOURS</small><b id="publicBranchHours">Configure official timings</b></div></div><div class="private-warning">🔒 Customer account numbers and confidential banking details are never displayed on this public page.</div></div></div>
+      </section>
+    </main>
+    <footer class="public-footer"><div class="wrap footer-row"><div class="brand-lockup"><span class="brand-mark"><span>₹</span><i></i></span><span><b>ICICI BANK</b><small>INDEPENDENT MANAGEMENT PORTAL</small></span></div><div>© <span id="yearNow"></span> · Independent demo website · Not an official ICICI Bank website</div><div><a href="#home">Back to top ↑</a></div></div></footer>
+  </section>
+
+  <!-- Role login centre -->
+  <section id="loginPage" class="page login-page hidden">
+    <button class="back-home" id="backHomeBtn">← Back to Home</button>
+    <div class="login-shell">
+      <div class="login-showcase"><div class="eyebrow"><span class="pulse-dot"></span> SECURE PORTAL ACCESS</div><h1>Welcome to your<br><em>banking workspace.</em></h1><p>Choose your authorized access role. Your dashboard and available modules will be based on assigned permissions.</p><div class="login-mini-scene"><div class="mini-bank">⌂<span>BRANCH</span></div><div class="mini-orbit"></div><div class="mini-coin">₹</div></div><div class="showcase-foot">ICICI BANK THEMED · ROLE-BASED ACCESS · SAMPLE DATA</div></div>
+      <div class="login-panel"><div class="login-panel-head"><div class="brand-mark"><span>₹</span><i></i></div><div><b>PORTAL LOGIN</b><small>Choose your account type</small></div></div>
+        <div class="role-picker" id="rolePicker">
+          <button class="role-option selected" data-role="super_admin"><span>🛡️</span><b>Super Admin</b></button>
+          <button class="role-option" data-role="bank_management"><span>📈</span><b>Bank Management</b></button>
+          <button class="role-option" data-role="branch_manager"><span>🏛️</span><b>Branch Manager</b></button>
+          <button class="role-option" data-role="operations_staff"><span>🧑‍💼</span><b>Operations Staff</b></button>
+          <button class="role-option" data-role="cashier"><span>💵</span><b>Cashier / Teller</b></button>
+          <button class="role-option" data-role="loan_staff"><span>📑</span><b>Loan Department</b></button>
+          <button class="role-option" data-role="customer"><span>🙋</span><b>Customer</b></button>
+          <button class="role-option" data-role="auditor"><span>🔎</span><b>Auditor / Compliance</b></button>
+        </div>
+        <form id="loginForm" class="login-form"><label>Email address<input id="loginEmail" type="email" placeholder="name@example.com" autocomplete="username" required></label><label>Password<input id="loginPassword" type="password" placeholder="Enter your password" autocomplete="current-password" required></label><div id="loginError" class="form-error" role="alert"></div><button class="btn btn-primary btn-block btn-large" type="submit">Secure Login <span>→</span></button></form>
+        <div class="demo-hint"><b>Sample login details</b><span>Use the selected role's local sample email and password from README_HINDI.md. These accounts are for preview only.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Authenticated app -->
+  <section id="appPage" class="page app-page hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-brand"><div class="brand-mark"><span>₹</span><i></i></div><div><b>ICICI BANK</b><small>MANAGEMENT PORTAL</small></div><button class="sidebar-collapse" id="sidebarCollapse">«</button></div>
+      <div class="side-user"><div class="user-avatar" id="userAvatar">A</div><div class="side-user-info"><b id="sideUserName">Administrator</b><small id="sideUserRole">Super Administrator</small></div><span class="online-dot"></span></div>
+      <div class="side-section-label">WORKSPACE</div><nav id="sideNav" class="side-nav"></nav>
+      <div class="side-bottom"><button id="themeQuickBtn" class="side-link"><span>🎨</span> Theme Studio <i>20+</i></button><button id="settingsQuickBtn" class="side-link"><span>⚙️</span> Settings</button><button id="logoutBtn" class="side-link logout-link"><span>↪</span> Sign out</button><div class="side-version">ICICI BANK · SAMPLE BUILD 1.0</div></div>
+    </aside>
+    <div class="app-main">
+      <header class="app-topbar"><button class="mobile-sidebar-toggle" id="sidebarToggle">☰</button><div class="breadcrumb"><span>Workspace</span><b>/</b><strong id="currentSection">Overview</strong></div><div class="topbar-right"><span class="demo-data-tag">SAMPLE DATA</span><button class="icon-button" id="topThemeBtn" title="Theme Studio">🎨</button><button class="icon-button notification-button" id="notificationsBtn" title="Notifications">♧<i></i></button><div class="top-avatar" id="topAvatar">A</div></div></header>
+      <main class="workspace-content" id="workspaceContent">
+        <div class="loading-state"><div class="loader-orbit"></div><b>Preparing your workspace…</b></div>
+      </main>
+      <footer class="app-footer"><span>Independent ICICI BANK-themed portal · local demo only</span><span>Do not enter actual customer banking credentials or confidential data.</span></footer>
+    </div>
+  </section>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
